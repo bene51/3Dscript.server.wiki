@@ -1,6 +1,5 @@
 # 3Dscript.server manual
 
-
 <img align="left" src="https://imagej.net/_images/d/d9/3Dscript-Logo.png" alt="drawing" width="80"/>
 
 3Dscript.server is a Fiji plugin that is intended to run as a service on a shared workstation and allows 3Dscript.clients to submit jobs to be rendered with 3Dscript.
@@ -34,10 +33,17 @@ Installation of client and server plugin is identical:
 
 ## Running the server plugin
 The server is simply started by clicking on _Plugins>3Dscript>3Dscript server_
-[[images/server-screenshot1.png]]
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/bene51/3Dscript.server/images/server-screenshot1.png" width="400">
+</p>
 
 ## Running the client plugin
 The client is started by clicking on _Plugins>3Dscript>3Dscript client_
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/bene51/3Dscript.server/images/fijiclient-screenshot1.png" width="300">
+</p>
 
 * Choose an image source, either _OMERO_ or _Shared file system_, then click on _Configure_ (see below)
 * Enter the desired width of the resulting video
@@ -46,6 +52,11 @@ The client is started by clicking on _Plugins>3Dscript>3Dscript client_
 * Click on _Run remotely_ to choose a processing server (see below).
 
 ### Using _OMERO_ as an image source
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/bene51/3Dscript.server/images/fijiclient-screenshot2.png" width="250">
+</p>
+
 Enter (in order)
 * The server address
 * The OMERO user account under which to access the image
@@ -53,6 +64,11 @@ Enter (in order)
 * The OMERO ID of the image to be rendered
 
 ### Using _Shared file system_ as an image source
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/bene51/3Dscript.server/images/fijiclient-screenshot3.png" width="350">
+</p>
+
 Enter (in order)
 * The URL of the dataset to render, in the form of \\\\\<server\>\\path|series\
 > On Windows, it is also possible to drag and drop the file (if it is mounted locally); the local path will automatically be converted to a valid URL\
@@ -62,6 +78,10 @@ Enter (in order)
 
 ### Selecting a processing server
 Click on _Detect servers in local network_
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/bene51/3Dscript.server/images/fijiclient-screenshot4.png" width="300">
+</p>
 
 After a few seconds, all available servers (which run 3Dscript.server) in the local network are listed. You can exclude detected servers by removing them from the list using the minus button. If a server is not listed (e.g., because it is in a different subnet), you can add it manually by adding its hostname or IP address after clicking the plus button.
 
