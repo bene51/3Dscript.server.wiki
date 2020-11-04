@@ -34,6 +34,7 @@ Installation of client and server plugin is identical:
 
 ## Running the server plugin
 The server is simply started by clicking on _Plugins>3Dscript>3Dscript server_
+[[images/server-screenshot1.png]]
 
 ## Running the client plugin
 The client is started by clicking on _Plugins>3Dscript>3Dscript client_
